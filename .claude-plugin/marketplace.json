@@ -1,0 +1,5 @@
+{
+  "name": "prompt-master",
+  "owner": { "name": "vhf7rm6fyb-png" },
+  "plugins": [{ "name": "prompt-master", "source": "./" }]
+}

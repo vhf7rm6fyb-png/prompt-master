@@ -1,0 +1,1 @@
+{ "name": "prompt-master", "version": "0.1.0", "description": "Bouton Prompt master au-dessus de la saisie : reformule le brouillon en prompt structuré via Claude", "types": "./types/index.d.ts" }
